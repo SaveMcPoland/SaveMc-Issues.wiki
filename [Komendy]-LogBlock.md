@@ -54,3 +54,7 @@ w czasie 3 dni i 2 godzin
 tylko te które wykonali gracze Rollczi i Fire
 tylko te które dotyczą bloków typu dirt
 ```
+Po wykonaniu komendy<br>
+![image](https://user-images.githubusercontent.com/49173834/135727770-54e8e1ad-0c48-4b7d-8067-b22f2d9d8a4f.png)<br>
+Akceptacja wykonania `/yes`<br>
+![image](https://user-images.githubusercontent.com/49173834/135727772-6b06272f-2018-4a17-b2c3-9acbc6badae0.png)<br>
