@@ -1,1 +1,1 @@
-`SaveMc Wiki by SaveMcTeam`
+SaveMc Wiki by SaveMcTeam
