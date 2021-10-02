@@ -11,4 +11,4 @@
 ***
 
 #### Administracja
-* [Komendy - LogBlock](https://savemc.pl/)
+* [Komendy - LogBlock](https://github.com/SaveMcPoland/SaveMc-Issues/wiki/%5BKomendy%5D-LogBlock)
